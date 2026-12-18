@@ -4,7 +4,6 @@
 
 **C/C++ & Unreal Engine 5 Developer · Geography & Cartography Student · Prague, CZ**
 
-[![ShadowFall](https://img.shields.io/badge/ShadowFall-shadow--fall.com-7C3AED?style=flat-square)](https://shadow-fall.com)
 [![Scout Web](https://img.shields.io/badge/Web-radotin.skauting.cz-06B6D4?style=flat-square)](https://radotin.skauting.cz/)
 [![GitHub](https://img.shields.io/badge/GitHub-AverixCZ-D97706?style=flat-square&logo=github&logoColor=white)](https://github.com/AverixCZ)
 
@@ -32,7 +31,7 @@ t_averix me = {
     .education     = "Charles University (Geography & Cartography) · 42 Prague",
     .focus         = "Game Dev · Low-Level Programming · Practical Tools",
     .current_stack = "C · C++ · UE5 (GAS) · Python · Java · TypeScript · PHP",
-    .active_work   = "ShadowFall · CloseTO · radotin.skauting.cz",
+    .active_work   = "ShadowFall · radotin.skauting.cz",
     .mindset       = "Understand first. Code second. Debug anyway."
 };
 ```
@@ -45,11 +44,6 @@ t_averix me = {
 | :--- | :--- | :--- |
 | **C Piscine (admitted to Core)** | 42 Prague | Nov 2026 |
 | **C++ Essentials 1 & 2** | Edube | Oct 2025 – Jan 2026 |
-| **Assistant Scout Leader (Polaris)** | Junák – český skaut | 2024 |
-| **Youth Camp Medic (Zdravotník zotavovacích akcí)** | <!-- doplň organizaci --> | <!-- doplň rok --> |
-<!-- Volitelně odkomentuj a doplň:
-| **Karate Referee** | <!-- doplň svaz/třídu --> | <!-- doplň rok --> |
--->
 
 ---
 
@@ -57,9 +51,8 @@ t_averix me = {
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| **[ShadowFall](https://shadow-fall.com)** *(Private)* | Unreal Engine 5, C++, GAS, Common UI | Indie medieval dark-fantasy survival horror & action RPG written ~90% in C++ (inventory/equipment, combat & AI, crafting). *Not hosted on GitHub due to repository size and closed source.* |
+| **ShadowFall** *(Private)* | Unreal Engine 5, C++, GAS, Common UI | Indie medieval dark-fantasy survival horror & action RPG written ~90% in C++ (inventory/equipment, combat & AI, crafting). *Not hosted on GitHub due to repository size and closed source.* |
 | **[radotin.skauting.cz](https://radotin.skauting.cz/)** | WordPress, PHP, Google Apps Script | Official website for a scout troop in Prague-Radotín, including security hardening and an automated clubhouse booking workflow. |
-| **[CloseTO](https://github.com/CloseTO-Diary)** | React Native, TypeScript, PHP, MySQL | Proximity-based social mobile app (PoC) with BLE radar detection and interactive venue check-in maps. |
 
 **Selected Public Repositories**
 
@@ -103,7 +96,7 @@ t_averix me = {
 - Game systems architecture (UE5, GAS, Common UI)
 - GIS, cartography & field navigation
 - Linux & Windows troubleshooting / administration
-- Event logistics, stage management & team coordination (scout troop leader, Game Access, GDS Prague)
+- Event logistics, stage management & team coordination (Game Access, GDS Prague)
 - First-principles problem solving
 
 ---
